@@ -66,7 +66,7 @@
     "name": "OTel AWS Log Processor",
     "repoName": "otel-aws-log-processor",
     "tagline": "High-Throughput OpenTelemetry Access Log Processor for AWS Services",
-    "description": "A high-performance Go-based AWS Lambda tool and stream processor that converts AWS access logs (ALB, NLB, WAF, CloudFront, and VPC Flow) into standardized OpenTelemetry (OTLP) records at line rate.",
+    "description": "A high-performance Go AWS Lambda that converts AWS access logs (ALB, NLB, WAF and CloudFront) into OpenTelemetry (OTLP) records and sends them to any OTLP backend. Free in production for one AWS account with up to 3 monitored resources and 30 GB/month; larger fleets are licensed per resource.",
     "category": "observability",
     "categoryLabel": "Observability & Telemetry",
     "language": "Go",
@@ -86,10 +86,12 @@
       "Zero-allocation SIMD string parsing for ALB, NLB, WAF, and CloudFront logs",
       "Direct conversion to OpenTelemetry Proto (OTLP) schemas",
       "Deployable as high-scale S3/EventBridge triggered AWS Lambda",
-      "Streaming gzip decompression with minimal heap pressure"
+      "Streaming gzip decompression with minimal heap pressure",
+      "Free production tier: 1 AWS account, 3 monitored resources, 30 GB/month, no licence key"
     ],
-    "cliCommand": "otel-aws-log-processor --bucket=aws-logs --format=otlp",
-    "architectureDetails": "Go binary leveraging reusable buffer pools and optimized string scanners to parse logs with microsecond execution times."
+    "cliCommand": "aws cloudformation deploy --template-file lambda.yaml --stack-name otel-aws-log-processor --capabilities CAPABILITY_IAM",
+    "architectureDetails": "Go binary leveraging reusable buffer pools and optimized string scanners to parse logs with microsecond execution times.",
+    "freeProductionTier": "1 AWS account, 3 monitored resources, 30 GB/month"
   },
   {
     "id": "jules-ai-agent",
