@@ -22,6 +22,8 @@ export interface Product {
   liveUrl?: string;
   /** Paid setup or support is offered for this open-source project. */
   commercialSupport?: boolean;
+  /** BSL projects whose licence also allows limited free production use, e.g. "1 AWS account, 3 monitored resources". */
+  freeProductionTier?: string;
   /** A related product to point readers to, e.g. the paid console for the free bot. */
   related?: { id: string; note: string };
 }
@@ -60,7 +62,7 @@ export const LICENSE_MODELS: LicenseModelInfo[] = [
     label: 'Commercial licence for production',
     shortLabel: 'Commercial licence',
     licenseName: 'BSL 1.1',
-    summary: 'Free for development, testing, CI and evaluation. Production use needs a commercial licence. Each release becomes Apache 2.0 after three years.',
+    summary: 'Free for development, testing, CI and evaluation. Production use needs a commercial licence, except within a free production tier where a project offers one. Each release becomes Apache 2.0 after three years.',
   },
 ];
 
@@ -87,6 +89,9 @@ export const getLicenseNote = (product: Product): string => {
     case 'free-core':
       return 'Free core in every environment; paid features need a licence key.';
     case 'commercial':
+      if (product.freeProductionTier) {
+        return `Free for non-production use and small production (${product.freeProductionTier}); beyond that production needs a commercial licence.`;
+      }
       return 'Free for non-production use; production needs a commercial licence.';
     default:
       if (product.commercialSupport) return 'Free to use anywhere. Paid setup and support available.';
