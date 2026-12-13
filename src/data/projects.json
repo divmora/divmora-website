@@ -186,7 +186,41 @@
       "Agent commands never see API keys or git tokens; pushing is a separate step without a model"
     ],
     "cliCommand": "zenith run --worktree --task 'Fix the pagination off-by-one and add a test'",
-    "architectureDetails": "Single Go binary with its own agent harness: tool calling and streaming across providers, step, token and time budgets, context compaction, a versioned JSON event and result contract, and a container image with common toolchains."
+    "architectureDetails": "Single Go binary with its own agent harness: tool calling and streaming across providers, step, token and time budgets, context compaction, a versioned JSON event and result contract, and a container image with common toolchains.",
+    "related": {
+      "id": "zenith-console",
+      "note": "Run it for a team, with tasks from issues, plan review in the browser and sandboxes in Docker or Kubernetes, in Zenith Console."
+    }
+  },
+  {
+    "id": "zenith-console",
+    "name": "Zenith Console",
+    "repoName": "zenith-console",
+    "tagline": "Self-Hosted Control Plane for the Zenith Coding Agent",
+    "description": "Runs the Zenith agent for a team: tasks from the browser, the API or a GitHub or GitLab issue, plan review in the browser, a sandbox per task in Docker or Kubernetes, live progress, and pull requests opened from a separate step so the agent never holds your code-host token. Model profiles, usage, budgets, schedules and metrics. Free core; paid features unlocked by a Divmora license key.",
+    "category": "ai-agents",
+    "categoryLabel": "AI & Autonomous Agents",
+    "language": "Go",
+    "license": "Elastic-2.0",
+    "githubUrl": "https://github.com/divmora/zenith-console",
+    "liveUrl": "https://divmora.github.io/zenith-console/",
+    "stars": 0,
+    "forks": 0,
+    "badge": "Coding Agent Platform",
+    "status": "active",
+    "metrics": [
+      { "label": "Tasks From", "value": "Browser / API / Issues" },
+      { "label": "Sandboxes", "value": "Docker / K8s" },
+      { "label": "Licensing", "value": "Free Core + License Key" }
+    ],
+    "features": [
+      "Start tasks with a zenith label or a /zenith comment on GitHub and GitLab issues, and get updates there",
+      "Review the agent's plan in the browser: approve it with a note or ask for a new one",
+      "A locked-down sandbox per task; code-host and model secrets never appear in a container spec",
+      "Model profiles with named keys, usage and cost, daily token budgets, schedules and metrics (some licensed)"
+    ],
+    "cliCommand": "docker compose up -d",
+    "architectureDetails": "Go server with PostgreSQL, a shared task queue, Docker and Kubernetes sandboxes that drive the zenith CLI through its JSON event contract, OIDC sign-in and an embedded React UI."
   },
   {
     "id": "code-review-console",
