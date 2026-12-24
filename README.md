@@ -20,8 +20,8 @@ Official web portal and open-source project showcase for **DIVMORA Technologies*
 
 ## 🛠️ Architecture & Tech Stack
 
-- **Framework**: React 18 + TypeScript + Vite
-- **Styling**: Tailwind CSS with custom Divmora brand palette and tactile shadow design system
+- **Framework**: React 19 + TypeScript 7 + Vite 8
+- **Styling**: Tailwind CSS 4 with custom Divmora brand palette and tactile shadow design system
 - **Icons**: Lucide React + Divmora SVG Brand Assets
 - **Deployment**: Static single-page distribution via GitHub Actions to GitHub Pages
 
@@ -31,7 +31,7 @@ Official web portal and open-source project showcase for **DIVMORA Technologies*
 
 ### Prerequisites
 - Node.js `26.x`
-- `pnpm` 9+
+- `pnpm` 12+
 - `make`
 
 ### Quick Start

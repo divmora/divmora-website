@@ -167,7 +167,7 @@ export const ProjectsCatalog: React.FC = () => {
                   onClick={() => setActiveLicense(isActive ? 'all' : model.id)}
                   className={`text-left p-4 rounded-xl border transition-all cursor-pointer ${
                     isActive
-                      ? 'bg-slate-900 border-slate-900 text-white shadow-sm'
+                      ? 'bg-slate-900 border-slate-900 text-white shadow-xs'
                       : 'bg-white border-slate-200 hover:border-slate-300'
                   }`}
                 >
@@ -196,7 +196,7 @@ export const ProjectsCatalog: React.FC = () => {
                 className={`
                   whitespace-nowrap px-3 py-1.5 rounded-lg text-xs font-semibold transition-all cursor-pointer select-none shrink-0
                   ${activeCategory === category.id
-                    ? 'bg-slate-900 text-white shadow-sm'
+                    ? 'bg-slate-900 text-white shadow-xs'
                     : 'bg-white text-slate-600 border border-slate-200 hover:border-slate-300 hover:text-slate-900'
                   }
                 `}
@@ -214,7 +214,7 @@ export const ProjectsCatalog: React.FC = () => {
               placeholder="Search projects..."
               value={searchQuery}
               onChange={(e) => setSearchQuery(e.target.value)}
-              className="w-full pl-8 pr-3 py-1.5 bg-white border border-slate-200 rounded-lg text-xs font-medium text-slate-900 placeholder-slate-400 focus:outline-none focus:border-blue-500 shadow-sm"
+              className="w-full pl-8 pr-3 py-1.5 bg-white border border-slate-200 rounded-lg text-xs font-medium text-slate-900 placeholder-slate-400 focus:outline-hidden focus:border-blue-500 shadow-xs"
             />
           </div>
         </div>
@@ -223,7 +223,7 @@ export const ProjectsCatalog: React.FC = () => {
         {spotlightProduct && (
           <div
             onClick={() => setSelectedProduct(spotlightProduct)}
-            className="p-6 sm:p-8 rounded-2xl bg-white border border-slate-200 shadow-sm hover:shadow-md hover:border-blue-300 transition-all cursor-pointer relative overflow-hidden group"
+            className="p-6 sm:p-8 rounded-2xl bg-white border border-slate-200 shadow-xs hover:shadow-md hover:border-blue-300 transition-all cursor-pointer relative overflow-hidden group"
           >
             <div className="flex flex-col lg:flex-row lg:items-center justify-between gap-6">
               <div className="space-y-3 max-w-2xl">
@@ -281,7 +281,7 @@ export const ProjectsCatalog: React.FC = () => {
                       target="_blank"
                       rel="noopener noreferrer"
                       onClick={(e) => e.stopPropagation()}
-                      className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-xl bg-purple-600 hover:bg-purple-700 text-white text-xs font-semibold shadow-sm transition-colors cursor-pointer mr-1"
+                      className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-xl bg-purple-600 hover:bg-purple-700 text-white text-xs font-semibold shadow-xs transition-colors cursor-pointer mr-1"
                     >
                       <Globe size={13} />
                       <span>Website</span>
@@ -298,7 +298,7 @@ export const ProjectsCatalog: React.FC = () => {
                     target="_blank"
                     rel="noopener noreferrer"
                     onClick={(e) => e.stopPropagation()}
-                    className="p-2 rounded-xl bg-slate-900 text-white hover:bg-slate-800 transition-colors shadow-sm ml-1"
+                    className="p-2 rounded-xl bg-slate-900 text-white hover:bg-slate-800 transition-colors shadow-xs ml-1"
                     title="View on GitHub"
                   >
                     <GithubIcon size={14} />
@@ -315,7 +315,7 @@ export const ProjectsCatalog: React.FC = () => {
             <div
               key={product.id}
               onClick={() => setSelectedProduct(product)}
-              className="p-6 rounded-2xl bg-white border border-slate-200/90 shadow-sm hover:shadow-md hover:border-slate-300 transition-all duration-200 flex flex-col justify-between group cursor-pointer"
+              className="p-6 rounded-2xl bg-white border border-slate-200/90 shadow-xs hover:shadow-md hover:border-slate-300 transition-all duration-200 flex flex-col justify-between group cursor-pointer"
             >
               {/* Card Top */}
               <div className="space-y-3.5">
@@ -402,7 +402,7 @@ export const ProjectsCatalog: React.FC = () => {
                     target="_blank"
                     rel="noopener noreferrer"
                     onClick={(e) => e.stopPropagation()}
-                    className="p-1.5 rounded-lg bg-slate-900 text-white hover:bg-slate-800 transition-colors shadow-sm cursor-pointer"
+                    className="p-1.5 rounded-lg bg-slate-900 text-white hover:bg-slate-800 transition-colors shadow-xs cursor-pointer"
                     title="View repository on GitHub"
                   >
                     <GithubIcon size={13} />
@@ -415,7 +415,7 @@ export const ProjectsCatalog: React.FC = () => {
 
         {/* Empty Fallback */}
         {filteredProducts.length === 0 && (
-          <div className="p-12 text-center rounded-2xl bg-white border border-slate-200 shadow-sm space-y-3">
+          <div className="p-12 text-center rounded-2xl bg-white border border-slate-200 shadow-xs space-y-3">
             <div className="text-slate-700 font-medium text-sm">No projects match these filters{searchQuery.trim() ? <> and &ldquo;{searchQuery}&rdquo;</> : null}</div>
             <button
               onClick={() => {

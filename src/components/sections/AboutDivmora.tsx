@@ -52,7 +52,7 @@ export const AboutDivmora: React.FC = () => {
           {/* Core Focus Pillars */}
           <div className="lg:col-span-6 space-y-4">
             
-            <div className="p-5 rounded-2xl bg-slate-50 border border-slate-200/80 shadow-sm space-y-2">
+            <div className="p-5 rounded-2xl bg-slate-50 border border-slate-200/80 shadow-xs space-y-2">
               <div className="flex items-center gap-3">
                 <div className="p-2 rounded-xl bg-blue-100/70 text-blue-700">
                   <Bot size={20} />
@@ -66,7 +66,7 @@ export const AboutDivmora: React.FC = () => {
               </p>
             </div>
 
-            <div className="p-5 rounded-2xl bg-slate-50 border border-slate-200/80 shadow-sm space-y-2">
+            <div className="p-5 rounded-2xl bg-slate-50 border border-slate-200/80 shadow-xs space-y-2">
               <div className="flex items-center gap-3">
                 <div className="p-2 rounded-xl bg-indigo-100/70 text-indigo-700">
                   <ShieldCheck size={20} />
@@ -80,7 +80,7 @@ export const AboutDivmora: React.FC = () => {
               </p>
             </div>
 
-            <div className="p-5 rounded-2xl bg-slate-50 border border-slate-200/80 shadow-sm space-y-2">
+            <div className="p-5 rounded-2xl bg-slate-50 border border-slate-200/80 shadow-xs space-y-2">
               <div className="flex items-center gap-3">
                 <div className="p-2 rounded-xl bg-sky-100/70 text-sky-700">
                   <Activity size={20} />

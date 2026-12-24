@@ -9,7 +9,7 @@ Thank you for your interest in contributing to the **DIVMORA Technologies** webs
 Ensure you have the following installed locally:
 
 - **Node.js**: `26.x`
-- **pnpm**: `9.x` or higher (`corepack enable && corepack prepare pnpm@latest --activate`)
+- **pnpm**: `12.x` or higher (`npm install -g pnpm@latest`)
 - **Make**: Available on macOS, Linux, and Windows (via WSL/Git Bash)
 
 ---

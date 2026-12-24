@@ -44,7 +44,7 @@ export const Navbar: React.FC<NavbarProps> = ({ currentRoute = 'home', onNavigat
     <header
       className={`
         fixed top-0 inset-x-0 z-40 transition-all duration-200 px-4 sm:px-8
-        ${isScrolled ? 'py-3 bg-white/90 backdrop-blur-md border-b border-slate-200/80 shadow-sm' : 'py-5 bg-transparent'}
+        ${isScrolled ? 'py-3 bg-white/90 backdrop-blur-md border-b border-slate-200/80 shadow-xs' : 'py-5 bg-transparent'}
       `}
     >
       <div className="max-w-7xl mx-auto flex items-center justify-between">
@@ -119,7 +119,7 @@ export const Navbar: React.FC<NavbarProps> = ({ currentRoute = 'home', onNavigat
             href={SITE_CONFIG.orgGithub}
             target="_blank"
             rel="noopener noreferrer"
-            className="flex items-center gap-2 px-3.5 py-2 rounded-xl bg-white border border-slate-200 hover:border-slate-300 shadow-sm transition-all text-xs font-semibold text-slate-700 hover:text-slate-900 cursor-pointer"
+            className="flex items-center gap-2 px-3.5 py-2 rounded-xl bg-white border border-slate-200 hover:border-slate-300 shadow-xs transition-all text-xs font-semibold text-slate-700 hover:text-slate-900 cursor-pointer"
           >
             <GithubIcon size={15} />
             <span>GitHub</span>
@@ -144,7 +144,7 @@ export const Navbar: React.FC<NavbarProps> = ({ currentRoute = 'home', onNavigat
         <div className="flex md:hidden items-center gap-2">
           <button
             onClick={() => setMobileMenuOpen(!mobileMenuOpen)}
-            className="p-2 rounded-xl border border-slate-200 bg-white text-slate-700 shadow-sm cursor-pointer"
+            className="p-2 rounded-xl border border-slate-200 bg-white text-slate-700 shadow-xs cursor-pointer"
             aria-label="Toggle navigation menu"
           >
             {mobileMenuOpen ? <X size={20} /> : <Menu size={20} />}

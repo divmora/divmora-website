@@ -61,7 +61,7 @@ export const TermsOfService: React.FC<TermsOfServiceProps> = ({ onBackToHome }) 
 
       {/* Overview Cards */}
       <div className="grid grid-cols-1 md:grid-cols-3 gap-4 my-8">
-        <div className="p-5 rounded-xl bg-white border border-slate-200 shadow-sm space-y-2">
+        <div className="p-5 rounded-xl bg-white border border-slate-200 shadow-xs space-y-2">
           <div className="w-8 h-8 rounded-lg bg-blue-50 text-blue-600 flex items-center justify-center">
             <Scale size={18} />
           </div>
@@ -71,7 +71,7 @@ export const TermsOfService: React.FC<TermsOfServiceProps> = ({ onBackToHome }) 
           </p>
         </div>
 
-        <div className="p-5 rounded-xl bg-white border border-slate-200 shadow-sm space-y-2">
+        <div className="p-5 rounded-xl bg-white border border-slate-200 shadow-xs space-y-2">
           <div className="w-8 h-8 rounded-lg bg-emerald-50 text-emerald-600 flex items-center justify-center">
             <Cpu size={18} />
           </div>
@@ -81,7 +81,7 @@ export const TermsOfService: React.FC<TermsOfServiceProps> = ({ onBackToHome }) 
           </p>
         </div>
 
-        <div className="p-5 rounded-xl bg-white border border-slate-200 shadow-sm space-y-2">
+        <div className="p-5 rounded-xl bg-white border border-slate-200 shadow-xs space-y-2">
           <div className="w-8 h-8 rounded-lg bg-purple-50 text-purple-600 flex items-center justify-center">
             <ShieldAlert size={18} />
           </div>
