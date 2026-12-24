@@ -55,7 +55,7 @@ export const ContactAndCompany: React.FC = () => {
         <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
           
           {/* Card 1: Direct Email */}
-          <div className="p-7 rounded-2xl bg-white border border-slate-200/90 shadow-sm flex flex-col justify-between hover:border-slate-300 transition-colors">
+          <div className="p-7 rounded-2xl bg-white border border-slate-200/90 shadow-xs flex flex-col justify-between hover:border-slate-300 transition-colors">
             <div className="space-y-4">
               <div className="w-10 h-10 rounded-xl bg-blue-50 border border-blue-100 flex items-center justify-center text-blue-600">
                 <Mail size={20} />
@@ -90,7 +90,7 @@ export const ContactAndCompany: React.FC = () => {
             <div className="pt-6 space-y-3">
               <a
                 href={`mailto:${SITE_CONFIG.contactEmail}?subject=Inquiry%20regarding%20Divmora%20Platforms`}
-                className="w-full inline-flex items-center justify-center gap-2 px-4 py-2.5 rounded-xl bg-blue-600 hover:bg-blue-700 text-white text-xs font-semibold shadow-sm transition-colors cursor-pointer"
+                className="w-full inline-flex items-center justify-center gap-2 px-4 py-2.5 rounded-xl bg-blue-600 hover:bg-blue-700 text-white text-xs font-semibold shadow-xs transition-colors cursor-pointer"
               >
                 <span>Compose Email</span>
                 <ExternalLink size={13} />
@@ -102,7 +102,7 @@ export const ContactAndCompany: React.FC = () => {
           </div>
 
           {/* Card 2: Open Source & Community */}
-          <div className="p-7 rounded-2xl bg-white border border-slate-200/90 shadow-sm flex flex-col justify-between hover:border-slate-300 transition-colors">
+          <div className="p-7 rounded-2xl bg-white border border-slate-200/90 shadow-xs flex flex-col justify-between hover:border-slate-300 transition-colors">
             <div className="space-y-4">
               <div className="w-10 h-10 rounded-xl bg-slate-100 border border-slate-200 flex items-center justify-center text-slate-800">
                 <GithubIcon size={20} />
@@ -131,7 +131,7 @@ export const ContactAndCompany: React.FC = () => {
                 href={SITE_CONFIG.orgGithub}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="w-full inline-flex items-center justify-center gap-2 px-4 py-2.5 rounded-xl bg-slate-900 hover:bg-slate-800 text-white text-xs font-semibold shadow-sm transition-colors cursor-pointer"
+                className="w-full inline-flex items-center justify-center gap-2 px-4 py-2.5 rounded-xl bg-slate-900 hover:bg-slate-800 text-white text-xs font-semibold shadow-xs transition-colors cursor-pointer"
               >
                 <span>Browse Repositories</span>
                 <ExternalLink size={13} />
@@ -143,7 +143,7 @@ export const ContactAndCompany: React.FC = () => {
           </div>
 
           {/* Card 3: Corporate Headquarters */}
-          <div className="p-7 rounded-2xl bg-white border border-slate-200/90 shadow-sm flex flex-col justify-between hover:border-slate-300 transition-colors">
+          <div className="p-7 rounded-2xl bg-white border border-slate-200/90 shadow-xs flex flex-col justify-between hover:border-slate-300 transition-colors">
             <div className="space-y-4">
               <div className="w-10 h-10 rounded-xl bg-emerald-50 border border-emerald-100 flex items-center justify-center text-emerald-600">
                 <Building2 size={20} />
@@ -198,7 +198,7 @@ export const ContactAndCompany: React.FC = () => {
               return (
                 <div
                   key={idx}
-                  className="rounded-xl border border-slate-200 bg-white shadow-sm overflow-hidden"
+                  className="rounded-xl border border-slate-200 bg-white shadow-xs overflow-hidden"
                 >
                   <button
                     onClick={() => setOpenFaq(isOpen ? null : idx)}

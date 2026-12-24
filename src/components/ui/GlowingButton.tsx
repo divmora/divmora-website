@@ -29,14 +29,14 @@ export const GlowingButton: React.FC<GlowingButtonProps> = ({
   };
 
   const variantClasses = {
-    blue: 'bg-blue-600 hover:bg-blue-700 text-white shadow-sm hover:shadow transition-all',
-    dark: 'bg-slate-900 hover:bg-slate-800 text-white shadow-sm hover:shadow transition-all',
-    ghost: 'bg-white text-slate-700 border border-slate-200 hover:bg-slate-50 hover:border-slate-300 shadow-sm transition-all',
+    blue: 'bg-blue-600 hover:bg-blue-700 text-white shadow-xs hover:shadow-sm transition-all',
+    dark: 'bg-slate-900 hover:bg-slate-800 text-white shadow-xs hover:shadow-sm transition-all',
+    ghost: 'bg-white text-slate-700 border border-slate-200 hover:bg-slate-50 hover:border-slate-300 shadow-xs transition-all',
     outline: 'bg-transparent text-slate-700 border border-slate-300 hover:bg-slate-50 transition-all',
-    orange: 'bg-blue-600 hover:bg-blue-700 text-white shadow-sm hover:shadow transition-all',
-    cyan: 'bg-sky-600 hover:bg-sky-700 text-white shadow-sm hover:shadow transition-all',
-    green: 'bg-emerald-600 hover:bg-emerald-700 text-white shadow-sm hover:shadow transition-all',
-    purple: 'bg-indigo-600 hover:bg-indigo-700 text-white shadow-sm hover:shadow transition-all',
+    orange: 'bg-blue-600 hover:bg-blue-700 text-white shadow-xs hover:shadow-sm transition-all',
+    cyan: 'bg-sky-600 hover:bg-sky-700 text-white shadow-xs hover:shadow-sm transition-all',
+    green: 'bg-emerald-600 hover:bg-emerald-700 text-white shadow-xs hover:shadow-sm transition-all',
+    purple: 'bg-indigo-600 hover:bg-indigo-700 text-white shadow-xs hover:shadow-sm transition-all',
   };
 
   const baseClasses = `

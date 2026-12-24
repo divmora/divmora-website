@@ -59,7 +59,7 @@ export const SecurityDisclosure: React.FC<SecurityDisclosureProps> = ({ onBackTo
 
       {/* Highlights / Commitments */}
       <div className="grid grid-cols-1 md:grid-cols-3 gap-4 my-8">
-        <div className="p-5 rounded-xl bg-white border border-slate-200 shadow-sm space-y-2">
+        <div className="p-5 rounded-xl bg-white border border-slate-200 shadow-xs space-y-2">
           <div className="w-8 h-8 rounded-lg bg-blue-50 text-blue-600 flex items-center justify-center">
             <Clock size={18} />
           </div>
@@ -69,7 +69,7 @@ export const SecurityDisclosure: React.FC<SecurityDisclosureProps> = ({ onBackTo
           </p>
         </div>
 
-        <div className="p-5 rounded-xl bg-white border border-slate-200 shadow-sm space-y-2">
+        <div className="p-5 rounded-xl bg-white border border-slate-200 shadow-xs space-y-2">
           <div className="w-8 h-8 rounded-lg bg-emerald-50 text-emerald-600 flex items-center justify-center">
             <ShieldCheck size={18} />
           </div>
@@ -79,7 +79,7 @@ export const SecurityDisclosure: React.FC<SecurityDisclosureProps> = ({ onBackTo
           </p>
         </div>
 
-        <div className="p-5 rounded-xl bg-white border border-slate-200 shadow-sm space-y-2">
+        <div className="p-5 rounded-xl bg-white border border-slate-200 shadow-xs space-y-2">
           <div className="w-8 h-8 rounded-lg bg-purple-50 text-purple-600 flex items-center justify-center">
             <Lock size={18} />
           </div>
@@ -125,8 +125,8 @@ export const SecurityDisclosure: React.FC<SecurityDisclosureProps> = ({ onBackTo
                 ✓ In Scope
               </span>
               <ul className="list-disc pl-4 space-y-1 text-xs text-slate-600">
-                <li>Divmora official website: <code className="bg-slate-100 px-1 py-0.5 rounded text-slate-800">https://divmora.com</code></li>
-                <li>All open-source repositories hosted on <code className="bg-slate-100 px-1 py-0.5 rounded text-slate-800">github.com/divmora/*</code> (including GitLab Fleet Governor, OwlFlow, Jules, Code Review Bot, Code Review Console, OTel AWS Log Processor)</li>
+                <li>Divmora official website: <code className="bg-slate-100 px-1 py-0.5 rounded-sm text-slate-800">https://divmora.com</code></li>
+                <li>All open-source repositories hosted on <code className="bg-slate-100 px-1 py-0.5 rounded-sm text-slate-800">github.com/divmora/*</code> (including GitLab Fleet Governor, OwlFlow, Jules, Code Review Bot, Code Review Console, OTel AWS Log Processor)</li>
                 <li>Published Go binaries, Docker containers, and serverless AWS Lambda deployment artifacts</li>
               </ul>
             </div>

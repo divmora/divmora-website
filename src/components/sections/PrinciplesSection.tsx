@@ -46,9 +46,9 @@ export const PrinciplesSection: React.FC = () => {
           {principles.map((item, idx) => (
             <div
               key={idx}
-              className="p-6 rounded-2xl bg-slate-50 border border-slate-200/80 shadow-sm space-y-4"
+              className="p-6 rounded-2xl bg-slate-50 border border-slate-200/80 shadow-xs space-y-4"
             >
-              <div className="p-3 w-fit rounded-xl bg-white border border-slate-200 shadow-sm">
+              <div className="p-3 w-fit rounded-xl bg-white border border-slate-200 shadow-xs">
                 {item.icon}
               </div>
 

@@ -9,9 +9,7 @@ This repository houses the official public web portal and open-source project sh
 ```
 divmora-website/
 ├── index.html                  # Single-page HTML entry point
-├── vite.config.ts              # Vite bundler configuration (manual chunk splitting, base path)
-├── tailwind.config.js          # Brand styling theme, colors, typography, tactile shadows
-├── postcss.config.js           # PostCSS configuration with Tailwind and Autoprefixer
+├── vite.config.ts              # Vite bundler configuration (Tailwind plugin, chunk splitting, base path)
 ├── tsconfig.json               # TypeScript compiler options (strict, bundler resolution)
 ├── public/                     # Static production assets
 │   ├── divmora-logo-clean.png  # Vector-clean brand mark
@@ -22,7 +20,7 @@ divmora-website/
 ├── src/
 │   ├── main.tsx                # React DOM render root
 │   ├── App.tsx                 # Top-level application container
-│   ├── index.css               # Global Tailwind directives & custom CSS animations
+│   ├── index.css               # Tailwind import, brand theme (@theme), custom utilities
 │   ├── vite-env.d.ts           # Vite client type definitions
 │   ├── components/
 │   │   ├── layout/             # Top-level shell (Navbar, Footer)
